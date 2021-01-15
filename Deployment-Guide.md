@@ -23,7 +23,7 @@ Table below lists the zip packages under /Deployment folder required during appl
 
 * After navigating to SharePoint, select **Create site.**
 
-<img src="/Images/1EmergencyButton1.png">
+![image](Images/1EmergencyButton1.png)
 
 * Select **Team site.**
 
