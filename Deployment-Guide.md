@@ -19,11 +19,12 @@ Table below lists the zip packages under /Deployment folder required during appl
 ## Step 1: Create SharePoint site
 
 
-* Sign in to https://www.office.com/, amd then select SharePoint on the left navigation bar. 
+* Sign in to https://www.office.com/, and then select SharePoint on the left navigation bar. 
 
 * After navigating to SharePoint, select **Create site.**
 
-![image](Images/1EmergencyButton1.png)
+[blob/main/Images/1EmergencyButton1.png]
+![test](https://github.com/OfficeDev/microsoft-teams-apps-emergency-button-app/blob/main/Images/1EmergencyButton1.png)
 
 * Select **Team site.**
 
