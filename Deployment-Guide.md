@@ -402,11 +402,7 @@ In order to configure the Power BI dashboards for the Get Support app. You will 
 
 ![image](Images/5EmergencyButton5.png)
 
-* Click on "Transform Data" in the "Home" tab:
-
-![image](Images/5EmergencyButton6.png)
-
-* In the Power Query Editor you will see an error. Click on "Go To Error":
+* Click on "Transform Data" in the "Home" tab. Now in the Power Query Editor you will see an error. Click on "Go To Error":
 
 ![image](Images/5EmergencyButton6.png)
 
