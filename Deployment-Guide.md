@@ -6,7 +6,8 @@ To begin you will need:
 - Power Apps Studio
 - Power Automate
 - A valid SharePoint Online license and permission to create lists and store data
-- A copy of the Emergency Button App zip [package](https://github.com/JackLauricourt/CallHandlerApp/archive/main.zip)
+- Power BI Desktop
+- A copy of the Get Support App zip [package](https://github.com/OfficeDev/microsoft-teams-apps-emergency-button-app/archive/main.zip)
 
 ## Package Contents
 Table below lists the zip packages under /Deployment folder required during application set up:
@@ -14,7 +15,9 @@ Table below lists the zip packages under /Deployment folder required during appl
 | Component | Filename | Description |
 |--|--|--|
 | SharePoint List creation flow | Name.zip | Creates the list necessary to hold the data in the app. |
-| Emergency Button Application | Name.zip | Allows users to request emergency assistance from supervisors. |
+| Get Support Application | Name.zip | Allows users to request emergency assistance from supervisors. |
+| Get Support Analytics Dashboard | Name.zip | Allows users to request emergency assistance from supervisors. |
+
 
 ## Step 1: Create SharePoint site
 
@@ -78,7 +81,7 @@ The app uses a list to store its data. You can use the **DeploySharePointlist** 
 * Select the newly imported flow, Deploy SharePoint Lists.
 * Select Edit on the command bar.
 * Open the 'Variable - Target Site for Lists' step card.
-* Under Value, change the URL with your SharePoint site (e.g. https://contoso.sharepoint.com/sites/EmergencyButton).
+* Under Value, change the URL with your SharePoint site (e.g. https://contoso.sharepoint.com/sites/GetSupportApp).
 
 
   ![image](/Images/2EmergencyButton5.png)
@@ -141,7 +144,7 @@ Steps below show how to set up permissions for the Requests list. Follow the ste
 ![image](/Images/2EmergencyButton12.png)
 
 
-## Step 3: Import and set up the Emergency Button App
+## Step 3: Import and set up the Get Support App
 
 After all SharePoint Lists have been created, you can import the app and connect it to your new data sources.
 
@@ -151,7 +154,7 @@ After all SharePoint Lists have been created, you can import the app and connect
 
 * Select Apps from the left navigation pane.
 * Select 'Import canvas app' on the command bar.
-* Upload the EmergencyButtonApp.zip file.
+* Upload the GetSupport.zip file.
 
 
 ![image](/Images/3EmergencyButton1.png)
@@ -168,12 +171,12 @@ After all SharePoint Lists have been created, you can import the app and connect
 
 ![image](/Images/3EmergencyButton3.png)
 
-#### Update the Emergency Button Power Automate flow
-This flow is called from within the Emergency Button app. This creates the emergency request in the SharePoint List. The flow passes the context information back to the Emergency Button app.
+#### Update the Get Support Power Automate flows
+These flows are called from within the Get Support app. This creates the emergency request in the SharePoint List. The flow passes the context information back to the Get Support App.
 
 * Go to https://flow.microsoft.com.
 * Select My Flows from the left navigation pane.
-* Select More commands(...) for Emergency Button Flow, and then select Edit.
+* Select More commands(...) for Get Support Flow, and then select Edit.
 
 
 ![image](/Images/3EmergencyButton4.png)
@@ -262,11 +265,30 @@ Your value should now look like this but instead have a unique set of characters
 
 
 * Select Save.
-* Click the back arrow to return to the detail screen for the Emergency Button Flow.
+* Click the back arrow to return to the detail screen for the Get Support Flow.
 * Turn on the flow in the command bar.
 
 
-## Step 4: Placing the Emergency Button App in Microsoft Teams
+Now we will follow the same steps for the Update SharePoint Item flow. 
+
+* Go to https://flow.microsoft.com.
+* Select My Flows from the left navigation pane.
+* Select More commands(...) for Update SharePoint Item flow, and then select Edit.
+
+
+![image](/Images/3EmergencyButton11.png)
+
+
+* In this Flow you will need to update the Teams ID, Channel ID, SharePoint URL and SharePoint List ID with the same information as you entered before in the previous flow. 
+
+![image](/Images/3EmergencyButton12.png)
+
+
+* Select Save.
+* Click the back arrow to return to the detail screen for the Get Support Flow.
+* Turn on the flow in the command bar.
+
+## Step 4: Placing the Get Support App in Microsoft Teams
 
 #### Sharing Power Apps
 
@@ -274,18 +296,18 @@ You need to share your Power Apps with relevant users in order to make the apps 
 
 It is important that you share the apps with right users. As an example,
 
-* Emergency Button App can be shared with all users in your organisation who are could be required to request access.
+* Get Support App can be shared with all users in your organisation who are could be required to request access.
 
 
-#### Deploying Emergency Button App to Microsoft Teams
+#### Deploying Get Support App to Microsoft Teams
 
-Deploying the Emergency Button App to Microsoft Teams is an easy way to promote adoption, minimize distractions, and amplify immediate action across the organization. Microsoft Teams Admins, as well as end-users, can add this app to Microsoft Teams, albeit with slightly different steps. Once you have downloaded the app following the written or video instructions above, the steps below walk through the process to deploy it to Microsoft Teams.
+Deploying the Get Support App to Microsoft Teams is an easy way to promote adoption, minimize distractions, and amplify immediate action across the organization. Microsoft Teams Admins, as well as end-users, can add this app to Microsoft Teams, albeit with slightly different steps. Once you have downloaded the app following the written or video instructions above, the steps below walk through the process to deploy it to Microsoft Teams.
 
-#### Download the Emergency Button App from Power Apps Homepage
+#### Download the Get Support App from Power Apps Homepage
 
 * Navigate to <https://make.powerapps.com>
 
-* The Emergency Button app should appear under "My Apps".
+* The Get Support app should appear under "My Apps".
 
 * Click the "..." to the right of the app name, then select the "Add to Teams" option.
 
@@ -342,3 +364,87 @@ Even if your Teams Admin has not taken steps to add this app to the Microsoft Te
 * Once the app icon appears on your app bar, right click the icon and select "pin". The app icon will remain on your app bar to provide you easy access, even after you navigate away from the app.
 
 ![image](/Images/4EmergencyButton8.png)
+
+
+## Step 5: Setup Power BI report to analyse insights from the app (Optional)
+
+### Downloading Power BI Desktop
+
+In order to configure the Power BI dashboards for the Get Support app. You will need to download and install [Microsoft Power BI Desktop.] (https://www.microsoft.com/en-us/download/details.aspx?id=58494) 
+
+
+### Configure Power BI
+
+* Download the Power BI package which contains the sample report to your local folder. Click here and then click on "Download" button.
+
+* Open the Power BI file in Power BI desktop and click on “Transform Data” from the “Home” menu at the top and click on the “Data Source Settings”.
+
+![image](/Images/5EmergencyButton1.png)
+
+* Click on "Change Source" from the modal dialog box: 
+
+![image](/Images/5EmergencyButton2.png)
+
+* Update the SharePoint URL and click on OK and then click Close buttons:
+
+![image](/Images/5EmergencyButton3.png)
+
+* After you update the SharePoint URL you will see an error for “Edit Credentials”, click on the “Edit Credentials” and choose “Microsoft Account” from the Authentication pop up, select the site from the drop-down “Select which level to apply these settings to” and click “Sign In”. 
+
+* After clicking on "Sign In" it should ideally open up a modal window asking you to select your User ID or enter User ID. Select your User ID and click “Connect”.
+
+* You will need to apply pending changes. 
+
+![image](/Images/5EmergencyButton4.png)
+
+
+* As we're transforming the data you will see this pop up "Apply query changes", click close: 
+
+![image](/Images/5EmergencyButton5.png)
+
+* Click on "Transform Data" in the "Home" tab:
+
+![image](/Images/5EmergencyButton6.png)
+
+* In the Power Query Editor you will see an error. Click on "Go To Error":
+
+![image](/Images/5EmergencyButton6.png)
+
+* Now click on "Edit Settings" and then select "Requests" before clicking "OK": 
+
+![image](/Images/5EmergencyButton7.png)
+
+You may also need to remove "Renamed Columns". If you recieve an error follow the steps we just followed to rectify this.
+
+* Now click "Close & Apply" in the "Home" tab. 
+
+* Once you eliminate any errors you should see the query change being applied and the report will now point to the SharePoint list you created. 
+
+![image](/Images/5EmergencyButton8.png)
+
+
+### Publish the report
+
+* Click on Publish to publish your Power BI Dashboard to the Power BI Service. You can find the "Publish" button on the "Home" tab. Select the appropiate O365 group in which you want to publish the report and click on "Select"
+
+![image](/Images/5EmergencyButton9.png)
+
+### Share the Power BI report 
+
+* Go to the Power BI [portal.](https://msit.powerbi.com/)
+
+* Click on "My Workspaces". Then click the share icon and choose the relevant users you'd like to see the report by adding their names. 
+
+### Add Power BI report to a Teams channel 
+
+Please ensure you have published the Power BI report as explained in the above steps before going ahead with the next steps. 
+
+* Navigate to the Teams channel in which you want to add the Power BI Dashboard and click on the "+" icon in the channel you'd like the dashboard to live. Click on Power BI and choose the Get Support Analytics dashboard. 
+
+![image](/Images/5EmergencyButton10.png)
+
+* After saving the Power BI dashboard it will now open in the Teams channel like below: 
+
+![image](/Images/5EmergencyButton11.png)
+
+It is recommended to schedule a refresh frequency of Power Bi to see the updated data published. You can find out further information [here.](https://docs.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
