@@ -26,11 +26,11 @@ Table below lists the zip packages under /Deployment folder required during appl
 
 * After navigating to SharePoint, select **Create site.**
 
-![image](/Images/1EmergencyButton1.png)
+![image](Images/1EmergencyButton1.png)
 
 * Select **Team site.**
 
-![image](/Images/1EmergencyButton2.png)
+![image](Images/1EmergencyButton2.png)
 
 * Enter name and description for your site.
 * Set Privacy settings to Public so that everyone in the company can get the necessary information.
@@ -53,24 +53,24 @@ The app uses a list to store its data. You can use the **DeploySharePointlist** 
 * Select Import on the command bar.
 * Upload **DeploySharePointList.zip** package.
 
-![image](/Images/2EmergencyButton1.png)
+![image](Images/2EmergencyButton1.png)
 
 * Under Related resources, add a SharePoint connection by selecting the Select during import link
 
-![image](/Images/2EmergencyButton2.png)
+![image](Images/2EmergencyButton2.png)
 
 * If you need to create a new SharePoint connection, select **+ Create new** in the **Import setup** pane.
  
  `note: a new tab/window will open to allow creating new connection keeping the existing tab open. Please do not close the existing tab.`
 * Select **New connection** on the command bar.
 
-![image](/Images/2EmergencyButton3.png)
+![image](Images/2EmergencyButton3.png)
 
 * Search for the SharePoint connector and click on +.
 * Choose "Connect directly (cloud-services)"to connect to SharePoint online.
 * Return to the tab where flow is imported, hit Refresh List, and select the connection you just created.
 
-![image](/Images/2EmergencyButton4.png)
+![image](Images/2EmergencyButton4.png)
 
 * Select Save, this will close the flyout menu.  
 * Select Import.
@@ -84,7 +84,7 @@ The app uses a list to store its data. You can use the **DeploySharePointlist** 
 * Under Value, change the URL with your SharePoint site (e.g. https://contoso.sharepoint.com/sites/GetSupportApp).
 
 
-  ![image](/Images/2EmergencyButton5.png)
+  ![image](Images/2EmergencyButton5.png)
 
 * Select Save.
 
@@ -102,9 +102,9 @@ The app uses a list to store its data. You can use the **DeploySharePointlist** 
 
 * Navigate to your SharePoint site and verify below SharePoint list is created by clicking on the gear icon in the top right > Site Contents. Please check if there is 1 SharePoint List created (as shown in below screenshot).
 
-![image](/Images/2EmergencyButton6.png)
+![image](Images/2EmergencyButton6.png)
 
-![image](/Images/2EmergencyButton7.png)
+![image](Images/2EmergencyButton7.png)
 
 ### SharePoint Security
 SharePoint Lists should be configured using principal of least privilege. This is to ensure that the users are only given privileges that they require for seamlessly using the Apps in an intended way.
@@ -123,25 +123,25 @@ Steps below show how to set up permissions for the Requests list. Follow the ste
 
 * Click on the gear icon on top right and then click Site contents.
 
-![image](/Images/2EmergencyButton8.png)
+![image](Images/2EmergencyButton8.png)
   
 * Click on the Request list.
 
-![image](/Images/2EmergencyButton9.png)
+![image](Images/2EmergencyButton9.png)
  
 * Click on the gear icon on top right and then click List settings.
 
-![image](/Images/2EmergencyButton10.png)
+![image](Images/2EmergencyButton10.png)
 
 * Click on Advanced Settings.
 
-![image](/Images/2EmergencyButton11.png)
+![image](Images/2EmergencyButton11.png)
 
 * Change the Read access to Read items that were created by the user.
 * Change the Create and Edit access to Create items and edit items that were created by the user.
 * Scroll down and select OK.
 
-![image](/Images/2EmergencyButton12.png)
+![image](Images/2EmergencyButton12.png)
 
 
 ## Step 3: Import and set up the Get Support App
@@ -157,19 +157,19 @@ After all SharePoint Lists have been created, you can import the app and connect
 * Upload the GetSupport.zip file.
 
 
-![image](/Images/3EmergencyButton1.png)
+![image](Images/3EmergencyButton1.png)
 
 
 * Complete the import setup for SharePoint Connection, Microsoft Teams Connection and Office 365 Users Connection by selecting the appropriate connections by using the Select during import hyperlink. You might have to create a [new connection](https://docs.microsoft.com/en-us/powerapps/maker/canvas-apps/add-data-connection) for Office 365 users, Microsoft Teams and SharePoint, if it doesn\'t already exist.
 `note: a new tab/window will open to allow creating new connection keeping the existing tab open. Please do not close the existing tab.`
 
 
-![image](/Images/3EmergencyButton2.png)
+![image](Images/3EmergencyButton2.png)
 
 
 * Return to the existing tab, click on select during importan and make the necessary connection. Now select Import.
 
-![image](/Images/3EmergencyButton3.png)
+![image](Images/3EmergencyButton3.png)
 
 #### Update the Get Support Power Automate flows
 These flows are called from within the Get Support app. This creates the emergency request in the SharePoint List. The flow passes the context information back to the Get Support App.
@@ -179,7 +179,7 @@ These flows are called from within the Get Support app. This creates the emergen
 * Select More commands(...) for Get Support Flow, and then select Edit.
 
 
-![image](/Images/3EmergencyButton4.png)
+![image](Images/3EmergencyButton4.png)
 
 * Open the Teams ID step card.
 * For Value, follow the below steps: 
@@ -188,7 +188,7 @@ These flows are called from within the Get Support app. This creates the emergen
 * Select Get link to team.
 
 
-![image](/Images/3EmergencyButton5.png)
+![image](Images/3EmergencyButton5.png)
 
 
 * Select Copy.
@@ -203,7 +203,7 @@ These flows are called from within the Get Support app. This creates the emergen
 
 Your value should now look like this, but instead have a unique set of characters that relate to your chosen Teams site. 
 
-![image](/Images/3EmergencyButton6.png)
+![image](Images/3EmergencyButton6.png)
 
 * Select Save. 
 
@@ -225,7 +225,7 @@ Your value should now look like this, but instead have a unique set of character
 
 Your value should now look like this, but instead have a unique set of characters that relate to your chosen Teams site. 
 
-![image](/Images/3EmergencyButton7.png)
+![image](Images/3EmergencyButton7.png)
 
 * Select Save.
 
@@ -234,7 +234,7 @@ Your value should now look like this, but instead have a unique set of character
 * For Value paste your SharePoint URL.
 
 
-![image](/Images/3EmergencyButton8.png)
+![image](Images/3EmergencyButton8.png)
 
 
 * Select Save.
@@ -245,7 +245,7 @@ Your value should now look like this, but instead have a unique set of character
 * Go to your SharePoint Request List. Click the gear icon on top right and then click List settings.
 
 
-![image](/Images/3EmergencyButton9.png)
+![image](Images/3EmergencyButton9.png)
 
 
 * In the browsers URL bar copy and paste the characters between %7B & %7D. Example in the table below, do not click the hyperlink.
@@ -255,13 +255,13 @@ Your value should now look like this, but instead have a unique set of character
 | https://m365x619933.sharepoint.com/sites/EmergencyButton/_layouts/15/listedit.aspx?List=%7Bf176ffc3-1fb1-41df-b208-4d2723fbb8ab%7D | f176ffc3-1fb1-41df-b208-4d2723fbb8ab |
 
 
-![image](/Images/3EmergencyButton10.png)
+![image](Images/3EmergencyButton10.png)
 
 
 Your value should now look like this but instead have a unique set of characters that relate to your Request list.
 
 
-![image](/Images/EmergencyButton1.png)
+![image](Images/EmergencyButton1.png)
 
 
 * Select Save.
@@ -276,12 +276,12 @@ Now we will follow the same steps for the Update SharePoint Item flow.
 * Select More commands(...) for Update SharePoint Item flow, and then select Edit.
 
 
-![image](/Images/3EmergencyButton11.png)
+![image](Images/3EmergencyButton11.png)
 
 
 * In this Flow you will need to update the Teams ID, Channel ID, SharePoint URL and SharePoint List ID with the same information as you entered before in the previous flow. 
 
-![image](/Images/3EmergencyButton12.png)
+![image](Images/3EmergencyButton12.png)
 
 
 * Select Save.
@@ -312,11 +312,11 @@ Deploying the Get Support App to Microsoft Teams is an easy way to promote adopt
 * Click the "..." to the right of the app name, then select the "Add to Teams" option.
 
 
-![image](/Images/4EmergencyButton1.png)
+![image](Images/4EmergencyButton1.png)
 
 * Click Download app.
 
-![image](/Images/4EmergencyButton2.png)
+![image](Images/4EmergencyButton2.png)
 
 
 ### Add app to your Microsoft Teams app store
@@ -327,20 +327,20 @@ Deploying the Get Support App to Microsoft Teams is an easy way to promote adopt
 * Use the "Upload a custom app" function at the bottom-left. If you don't see Upload a custom app option it may mean that this option is disabled for your organisation. Contact you team's administrator to further support you. 
 
 
-![image](/Images/4EmergencyButton3.png)
+![image](Images/4EmergencyButton3.png)
 
 
 * Click Upload for \[Organisation Name\].
 * Upload the zip file you downloaded from Power Apps in the prior step.
 
 
-![image](/Images/4EmergencyButton4.png)
+![image](Images/4EmergencyButton4.png)
 
 
 * Once uploaded, the app appears in the app store.
 
 
-![image](/Images/4EmergencyButton5.png)
+![image](Images/4EmergencyButton5.png)
 
 
 #### Pin the app to your personal Microsoft Teams app bar (any Microsoft Teams user)
@@ -352,18 +352,18 @@ Even if your Teams Admin has not taken steps to add this app to the Microsoft Te
 * Click the app from the app store.
 
 
-![image](/Images/4EmergencyButton6.png)
+![image](Images/4EmergencyButton6.png)
 
 
 * Click Add to add app to your app bar.
 
 
-![image](/Images/4EmergencyButton7.png)
+![image](Images/4EmergencyButton7.png)
 
 
 * Once the app icon appears on your app bar, right click the icon and select "pin". The app icon will remain on your app bar to provide you easy access, even after you navigate away from the app.
 
-![image](/Images/4EmergencyButton8.png)
+![image](Images/4EmergencyButton8.png)
 
 
 ## Step 5: Setup Power BI report to analyse insights from the app (Optional)
@@ -379,15 +379,15 @@ In order to configure the Power BI dashboards for the Get Support app. You will 
 
 * Open the Power BI file in Power BI desktop and click on “Transform Data” from the “Home” menu at the top and click on the “Data Source Settings”.
 
-![image](/Images/5EmergencyButton1.png)
+![image](Images/5EmergencyButton1.png)
 
 * Click on "Change Source" from the modal dialog box: 
 
-![image](/Images/5EmergencyButton2.png)
+![image](Images/5EmergencyButton2.png)
 
 * Update the SharePoint URL and click on OK and then click Close buttons:
 
-![image](/Images/5EmergencyButton3.png)
+![image](Images/5EmergencyButton3.png)
 
 * After you update the SharePoint URL you will see an error for “Edit Credentials”, click on the “Edit Credentials” and choose “Microsoft Account” from the Authentication pop up, select the site from the drop-down “Select which level to apply these settings to” and click “Sign In”. 
 
@@ -395,24 +395,24 @@ In order to configure the Power BI dashboards for the Get Support app. You will 
 
 * You will need to apply pending changes. 
 
-![image](/Images/5EmergencyButton4.png)
+![image](Images/5EmergencyButton4.png)
 
 
 * As we're transforming the data you will see this pop up "Apply query changes", click close: 
 
-![image](/Images/5EmergencyButton5.png)
+![image](Images/5EmergencyButton5.png)
 
 * Click on "Transform Data" in the "Home" tab:
 
-![image](/Images/5EmergencyButton6.png)
+![image](Images/5EmergencyButton6.png)
 
 * In the Power Query Editor you will see an error. Click on "Go To Error":
 
-![image](/Images/5EmergencyButton6.png)
+![image](Images/5EmergencyButton6.png)
 
 * Now click on "Edit Settings" and then select "Requests" before clicking "OK": 
 
-![image](/Images/5EmergencyButton7.png)
+![image](Images/5EmergencyButton7.png)
 
 You may also need to remove "Renamed Columns". If you recieve an error follow the steps we just followed to rectify this.
 
@@ -420,14 +420,14 @@ You may also need to remove "Renamed Columns". If you recieve an error follow th
 
 * Once you eliminate any errors you should see the query change being applied and the report will now point to the SharePoint list you created. 
 
-![image](/Images/5EmergencyButton8.png)
+![image](Images/5EmergencyButton8.png)
 
 
 ### Publish the report
 
 * Click on Publish to publish your Power BI Dashboard to the Power BI Service. You can find the "Publish" button on the "Home" tab. Select the appropiate O365 group in which you want to publish the report and click on "Select"
 
-![image](/Images/5EmergencyButton9.png)
+![image](Images/5EmergencyButton9.png)
 
 ### Share the Power BI report 
 
@@ -441,10 +441,10 @@ Please ensure you have published the Power BI report as explained in the above s
 
 * Navigate to the Teams channel in which you want to add the Power BI Dashboard and click on the "+" icon in the channel you'd like the dashboard to live. Click on Power BI and choose the Get Support Analytics dashboard. 
 
-![image](/Images/5EmergencyButton10.png)
+![image](Images/5EmergencyButton10.png)
 
 * After saving the Power BI dashboard it will now open in the Teams channel like below: 
 
-![image](/Images/5EmergencyButton11.png)
+![image](Images/5EmergencyButton11.png)
 
 It is recommended to schedule a refresh frequency of Power Bi to see the updated data published. You can find out further information [here.](https://docs.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
