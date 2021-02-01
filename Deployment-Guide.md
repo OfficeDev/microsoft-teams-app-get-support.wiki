@@ -14,13 +14,11 @@ Table below lists the zip packages under /Deployment folder required during appl
 
 | Component | Filename | Description |
 |--|--|--|
-| SharePoint List creation flow | Name.zip | Creates the list necessary to hold the data in the app. |
-| Get Support Application | Name.zip | Allows users to request emergency assistance from supervisors. |
-| Get Support Analytics Dashboard | Name.zip | Allows users to request emergency assistance from supervisors. |
-
+| SharePoint List creation flow | Flow/DeploySharePointList.zip.zip | Creates the list necessary to hold the data in the app. |
+| Get Support Application | App/GetSupport.zip | Allows users to request emergency assistance from supervisors. |
+| Get Support Analytics Dashboard | Power BI/Get Support Analytics.pbix | Dashboard to analyze escalations. |
 
 ## Step 1: Create SharePoint site
-
 
 * Sign in to https://www.office.com/, and then select SharePoint on the left navigation bar. 
 
