@@ -182,11 +182,11 @@ Follow the below steps to see how you can do this.
 
 ![image](Images/GetSupport2.png)
 
-* You could from here rename the three categories. However, you may want to add an additional button or remove a button. To do this you need to add or remove the following string of code ',{Label:"Button Name",Category:"Button Name"}'. In the example below I have added a button. 
+* You could from here rename the three categories. However, you may want to add an additional button or remove a button. To do this you need to add or remove the following string of code ',{Label:"Button Name",Category:"Button Name"}' before the closed bracket. In the example below I have added a button. 
 
 ![image](Images/GetSupport3.png)
 
-* To add/remove the button you now need to click on the three '...' next to the word App in the Tree view and click 'Run OnStart'. 
+* To add/remove the button to the app you now need to click on the three '...' next to the word App in the Tree view and click 'Run OnStart'. 
 
 ![image](Images/GetSupport4.png)
 
