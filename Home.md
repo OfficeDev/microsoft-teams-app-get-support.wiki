@@ -15,3 +15,5 @@ Features include:
 -   Notifications sent to requestor informing them of who has been assigned 
 -   Notifications sent to assigned supervisor informing them of who needs assistance 
 -   Audit trail held in SharePoint site
+
+![image](Images/Get-Support-GIF.gif)

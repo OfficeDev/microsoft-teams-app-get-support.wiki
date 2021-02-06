@@ -169,6 +169,33 @@ After all SharePoint Lists have been created, you can import the app and connect
 
 ![image](Images/3EmergencyButton3.png)
 
+### Configuring the app to fit your organisation 
+
+Once you have successfully imported the app, by default you will have three buttons "Police", "Fire" & "Ambulance". Now the app is imported you can edit the buttons using the Power Apps Studio. 
+Follow the below steps to see how you can do this. 
+
+* Once the app has been opened in Power Apps Studio select from the Tree view 'App'. 
+
+![image](Images/GetSupport1.png)
+
+* In the OnStart property you will see the following string. 
+
+![image](Images/GetSupport2.png)
+
+* You could from here rename the three categories. However, you may want to add an additional button or remove a button. To do this you need to add or remove the following string of code ',{Label:"Button Name",Category:"Button Name"}'. In the example below I have added a button. 
+
+![image](Images/GetSupport3.png)
+
+* To add/remove the button you now need to click on the three '...' next to the word App in the Tree view and click 'Run OnStart'. 
+
+![image](Images/GetSupport4.png)
+
+* Now you will see the app has automatically adjusted the buttons to fit on the display. This app will comfortably support 8 buttons on screen, but you could extend this.
+
+![image](Images/GetSupport5.png)
+
+* Don't forget to save and publish your changes. Otherwise users of the app see the default three buttons.
+
 #### Update the Get Support Power Automate flows
 These flows are called from within the Get Support app. This creates the emergency request in the SharePoint List. The flow passes the context information back to the Get Support App.
 
@@ -285,6 +312,17 @@ Now we will follow the same steps for the Update SharePoint Item flow.
 * Select Save.
 * Click the back arrow to return to the detail screen for the Get Support Flow.
 * Turn on the flow in the command bar.
+
+
+### Configuring the Flow for your organisation
+By default the Get Support App will send 3 reminders every 10 seconds. You may find that this is too quick or slow for your organisation and therefore want to change this behaviour. 
+
+* In the Get Support Flow you will need to open 'Reminder time in seconds' & 'Maximum reminders'. 
+* By deafult you will see 10 seconds & 3 reminders. You can now amend these to a value that better suits your purpose. Shown below: 
+
+![image](Images/GetSupport6.png)
+
+* Finally, remember to press Save. Otherwise this behaviour will not change. You will know the flow has successfully been saved when you see the message 'Your Flow is ready to go. We recommend you test it'.
 
 ## Step 4: Placing the Get Support App in Microsoft Teams
 
