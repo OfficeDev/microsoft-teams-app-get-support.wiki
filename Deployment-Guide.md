@@ -357,8 +357,15 @@ Deploying the Get Support App to Microsoft Teams is an easy way to promote adopt
 
 ### Add app to your Microsoft Teams app store
 
+* Now the GetSupport.zip file has been downloaded you will need to alter the App ID. 
 
-* Once the app has been downloaded from your Power Apps homepage as a zip file, open Microsoft Teams and navigate to the app store.
+Extract the GetSupport.zip file on your computer and edit the manifest.json file.
+
+Replace AppID with 5c41e312-43b8-49db-ac98-68dedb87493c and save the manifest.json
+
+Rezip the 3 files (Manifest and two icons)
+
+* Once the app ID has been altered and rezipped open Microsoft Teams and navigate to the app store.
 
 * Use the "Upload a custom app" function at the bottom-left. If you don't see Upload a custom app option it may mean that this option is disabled for your organisation. Contact you team's administrator to further support you. 
 
